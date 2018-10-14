@@ -31,7 +31,7 @@ A set of constellation lines
 ### Class: Sun
 ### Class: Moon
 ### Class: Sky
-Representation of the sky, with the stars and constellations.
+Representation of the sky, with stars, constellations, the sun, and the moon.
 #### Data
 | Property | Type | Description |
 | --- | --- | --- |
