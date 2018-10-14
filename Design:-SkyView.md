@@ -46,7 +46,7 @@ Representation of a viewer.
 | azimuth | ? |
 | fov | ? |
 | zoom | ? |
-| constellationMode | String | "always", "never", or "onhover" |
+| constellationMode | String | "always", "never", or "focus" |
 ### Class: SkyView
 Displays stars and constellations. Interacts directly with mechanism for drawing stars and constellations.
 Filters stars for visible stars in viewer's FOV.
