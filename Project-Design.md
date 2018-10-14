@@ -1,4 +1,4 @@
 # Project Design
 ## Overview
-## View
+## SkyView
 ## Star and Constellation Data
