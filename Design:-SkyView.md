@@ -46,6 +46,7 @@ Representation of a viewer.
 | altitude | ? |
 | azimuth | ? |
 | fov | ? |
+| zoom | ? |
 ### Class: SkyView
 Displays stars and constellations. Interacts directly with mechanism for drawing stars and constellations.
 Filters stars for visible stars in viewer's FOV.
