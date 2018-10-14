@@ -1,6 +1,6 @@
 # Design: Project
 ## Overview
-## StarCatalog
-Connects to a star catalog database. Outputs a Sky object for SkyView to use.
 ## SkyView
-Takes a Sky object and a Viewer object. Displays stars and constellations in the perspective of the viewer.
+Takes a Viewer object and an optional StarCatalog object. Displays stars and constellations in the perspective of the viewer.
+## StarCatalog
+Outputs a Sky object for the SkyView containing star and constellation data. Default StarCatalog used by SkyView connects to a star catalog database.
