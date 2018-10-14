@@ -1,4 +1,4 @@
-# SkyView Design
+# Design: SkyView
 ## Overview
 ## Classes
 ### Class: Star
