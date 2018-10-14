@@ -1,4 +1,4 @@
-# Project Design
+# View Design
 ## Overview
 ## Classes
 ### Class: Star
