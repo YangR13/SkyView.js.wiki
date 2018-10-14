@@ -5,4 +5,4 @@ Takes an HTML div, an optional Sky object, and an optional Viewer object. Displa
 
 Optional viewer controls and data displays that can be enabled: mouse controls (pan, tilt, and zoom), location picker, date picker, time slider, compass, altitude, azimuth, etc.
 ## StarCatalog
-Used by SkyView to generate the default Sky object. Connects to a star catalog database.
+Used by SkyView to generate the default Sky object if one isn't provided. Connects to a star catalog database.
