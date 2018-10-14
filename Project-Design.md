@@ -1,42 +1,52 @@
 # Project Design
 ## Overview
 ## Classes
-### star
+### Class: Star
 A single star.
-#### Properties
-* id: String
-* name: String
-* color: String (#RRGGBB)
-* brightness: Number (0-1)
-* size: ?
-* location: ?
+#### Data
+| Property | Type | Description |
+| --- | --- | --- |
+| id | String |
+| name | String |
+| color | String | ('#RRGGBB') |
+| brightness | Number | (0-1) |
+| size | ? |
+| location | ? |
 #### Visual Representation
 DOM element with dimensions 1x1.
-### constellationLine
+### Class: ConstellationLine
 A line connecting two stars in a constellation.
-#### Properties
-* stars: Set (star.id)
+#### Data
+| Property | Type | Description |
+| --- | --- | --- |
+| stars | Set (String) | Set of two star IDs. |
 #### Visual Representation
 White line with width of 1.
-### constellation
+### Class: Constellation
 A set of constellation lines
-#### Properties
-* name
-* constellationLines: Set (constellationLine)
-### sky
-Representation of the sky, with the stars and constellations.
-#### Properties
-* stars: Set (star)
-* constellations: Set (constellation)
-### viewer
-Representation of a viewer.
-#### Properties
-* location: ?
-* time: ?
-* altitude: ?
-* azimuth: ?
-* fov: ?
-### view
+#### Data
+| Property | Type | Description |
+| --- | --- | --- |
+| name | String |
+| constellationLines | Set (ConstellationLine) |
+### Class: Sky
+Singleton. Representation of the sky, with the stars and constellations.
+#### Data
+| Property | Type | Description |
+| --- | --- | --- |
+| stars | Set (Star) |
+| constellations | Set (Constellation) |
+### Class: Viewer
+Singleton. Representation of a viewer.
+#### Data
+| Property | Type | Description |
+| --- | --- | --- |
+| location | ? |
+| time | ? |
+| altitude | ? |
+| azimuth | ? |
+| fov | ? |
+### Class: View
 Displays stars and constellations. Interacts directly with mechanism for drawing stars and constellations.
 Filters stars for visible stars in viewer's FOV.
 Converts star and constellation coordinates to horizontal coordinates.
