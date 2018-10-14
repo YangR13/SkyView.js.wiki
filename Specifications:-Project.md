@@ -1,4 +1,4 @@
-# Project Specifications
+# Specifications: Project
 ## Overview
 
 ## SkyView.js Library
