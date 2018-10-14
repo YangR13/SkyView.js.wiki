@@ -30,14 +30,14 @@ A set of constellation lines
 | name | String |
 | constellationLines | Set (ConstellationLine) |
 ### Class: Sky
-Singleton. Representation of the sky, with the stars and constellations.
+Representation of the sky, with the stars and constellations.
 #### Data
 | Property | Type | Description |
 | --- | --- | --- |
 | stars | Set (Star) |
 | constellations | Set (Constellation) |
 ### Class: Viewer
-Singleton. Representation of a viewer.
+Representation of a viewer.
 #### Data
 | Property | Type | Description |
 | --- | --- | --- |
@@ -51,4 +51,9 @@ Displays stars and constellations. Interacts directly with mechanism for drawing
 Filters stars for visible stars in viewer's FOV.
 Converts star and constellation coordinates to horizontal coordinates.
 Alters star color / brightness based on environment (e.g. time of day, location).
+#### Data
+| Property | Type | Description |
+| --- | --- | --- |
+| sky | Sky |
+| viewer | Viewer |
 
