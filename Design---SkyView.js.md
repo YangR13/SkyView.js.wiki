@@ -1,4 +1,4 @@
-# Project Design
+# Design - SkyView.js
 ## Overview
 ## StarCatalog
 Connects to a star catalog database. Outputs a Sky object for SkyView to use.
