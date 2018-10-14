@@ -1,6 +1,5 @@
-# Specifications: Project
 ## Overview
 
 ## SkyView.js Library
 
-## Website
+## Example Website
