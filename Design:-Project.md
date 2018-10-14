@@ -8,6 +8,6 @@ Optional viewer controls and data displays that can be enabled:
 * Time slider
 * Compass
 * Altitude and azimuth
-* Constellation mode (never, on hover, always) 
+* Constellation mode (always, never, onhover) 
 ## StarCatalog
 Used by SkyView to generate the default Sky object if one isn't provided. Connects to a star catalog database.
