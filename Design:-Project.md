@@ -1,4 +1,3 @@
-# Components
 ## SkyView
 Takes an HTML div, an optional Sky object, and an optional Viewer object. Displays stars and constellations in the perspective of the viewer.
 
