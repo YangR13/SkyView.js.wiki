@@ -28,6 +28,8 @@ A set of constellation lines
 | --- | --- | --- |
 | name | String |
 | constellationLines | Set (ConstellationLine) |
+### Class: Sun
+### Class: Moon
 ### Class: Sky
 Representation of the sky, with the stars and constellations.
 #### Data
@@ -35,6 +37,8 @@ Representation of the sky, with the stars and constellations.
 | --- | --- | --- |
 | stars | Set (Star) |
 | constellations | Set (Constellation) |
+| sun | Sun |
+| moon | Moon |
 ### Class: Viewer
 Representation of a viewer.
 #### Data
@@ -48,7 +52,7 @@ Representation of a viewer.
 | zoom | ? |
 | constellationMode | String | "always", "never", or "focus" |
 ### Class: SkyView
-Displays stars and constellations. Interacts directly with mechanism for drawing stars and constellations.
+Displays stars, constellations, sun, and moon in an HTML div.
 Filters stars for visible stars in viewer's FOV.
 Converts star and constellation coordinates to horizontal coordinates.
 Alters star color / brightness based on environment (e.g. time of day, location).
