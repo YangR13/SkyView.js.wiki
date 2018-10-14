@@ -19,7 +19,7 @@ A line connecting two stars in a constellation.
 #### Data
 | Property | Type | Description |
 | --- | --- | --- |
-| stars | Set (String) | Set of two star IDs. |
+| stars | Set (Star) | Set of two stars |
 #### Visual Representation
 White line with width of 1.
 ### Class: Constellation
